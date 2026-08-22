@@ -1,6 +1,3 @@
-# devsecops-learning
-My journey learning DevSecOps from beginner to advanced.
-
 # My DevSecOps Learning Journey
 
 I am learning DevSecOps from beginner level.
